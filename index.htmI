@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BondX - Solana Token Launchpad</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090d12;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    border-bottom: 1px solid #202832;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #32e6a1;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: #32e6a1;
+}
+
+.hero p {
+    color: #aab4c0;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #32e6a1;
+    color: #07120d;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.section {
+    padding: 40px 7%;
+}
+
+.section h2 {
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #141c25;
+    border: 1px solid #273441;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aab4c0;
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px;
+    color: #82909e;
+    border-top: 1px solid #202832;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    nav a {
+        margin-left: 8px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BondX.</div>
+    <nav>
+        <a href="#explore">Explore</a>
+        <a href="#launch">Launch</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Discover the next <span>100x</span></h1>
+    <p>The next generation Solana token launchpad.</p>
+    <button onclick="document.getElementById('explore').scrollIntoView()">
+        Explore Tokens
+    </button>
+</section>
+
+<section class="section" id="explore">
+    <h2>🔥 Trending Tokens</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🚀 SOLCAT</h3>
+            <p>Market Cap: $25,000</p>
+            <p>Network: Solana</p>
+            <button>View Token</button>
+        </div>
+
+        <div class="card">
+            <h3>🐸 PEPEX</h3>
+            <p>Market Cap: $48,000</p>
+            <p>Network: Solana</p>
+            <button>View Token</button>
+        </div>
+
+        <div class="card">
+            <h3>🦍 APECOIN</h3>
+            <p>Market Cap: $12,000</p>
+            <p>Network: Solana</p>
+            <button>View Token</button>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="launch">
+    <div class="card">
+        <h2>Create Your Token</h2>
+        <p>Launch your next big idea on BondX.</p>
+        <button onclick="alert('Token creation coming soon!')">
+            Launch Token
+        </button>
+    </div>
+</section>
+
+<footer>
+    © 2026 BondX. Built on Solana.
+</footer>
+
+</body>
+</html>
